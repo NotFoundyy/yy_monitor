@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/ground.jpg</file>
+        <file>img/wd.png</file>
+        <file>img/js.png</file>
+        <file>img/pd.png</file>
+        <file>img/setting.png</file>
+        <file>img/eye_close.png</file>
+        <file>img/eye_open.png</file>
+        <file>img/icon.png</file>
+        <file>img/logo.png</file>
+        <file>img/four.png</file>
+        <file>img/one.png</file>
+    </qresource>
+</RCC>
